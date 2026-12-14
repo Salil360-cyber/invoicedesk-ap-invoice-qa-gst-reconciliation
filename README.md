@@ -6,6 +6,8 @@ An accounts payable quality review for a fictional Indian manufacturer: 18 check
 
 > All data is synthetic. Every company, PAN and GSTIN is made up. Errors were planted on purpose, and an independent answer key proves the checks find all of them.
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Results
 
 | | |
