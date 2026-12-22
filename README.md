@@ -25,6 +25,18 @@ An accounts payable quality review for a fictional Indian manufacturer: 18 check
 
 **Root cause found:** 4 suppliers exist twice in the vendor master under name variants ("Swift Metals Pvt Ltd" / "Swift Metals Private Limited"). That is how the cross-vendor duplicate invoices got in.
 
+## SQL in action
+
+Run in PostgreSQL 18 with pgAdmin 4. Every count matches the answer key. Full step-by-step log: [`sql_run_log`](sql_run_log/README.md).
+
+**The seven SQL files in the PSQL Tool, ending in the exception report (279 rows: High 102, Medium 127, Low 50):**
+
+![PSQL Tool: exception report, 279 rows](sql_run_log/screenshots/step06_exception_report.png)
+
+**A harder query in the Query Tool: suppliers with more than Rs 50,000 of GST credit at risk (view, JOIN, GROUP BY, HAVING):**
+
+![Query Tool: suppliers with GST credit at risk above Rs 50,000](sql_run_log/screenshots/practice_hard1_tax_at_risk_suppliers.png)
+
 ## The checks
 
 | Area | Check | Count |
