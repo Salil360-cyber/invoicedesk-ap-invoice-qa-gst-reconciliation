@@ -49,6 +49,14 @@ Built in Excel with formulas, 3 PivotTables and a chart. Every count matches the
 
 ![Excel PivotTable and chart: ITC at risk by supplier](excel_run_log/screenshots/06_pivot_suppliers_at_risk_chart.png)
 
+**PivotTable: GSTR-2B match status of all 2,884 invoices (40 missing in 2B, 40 with different amounts):**
+
+![Excel PivotTable: GSTR-2B match status](excel_run_log/screenshots/04_pivot_gst_2b_status.png)
+
+**PivotTable: payment status of all 2,884 invoices (6 paid twice, 8 overpaid, 18 underpaid, 20 overdue):**
+
+![Excel PivotTable: payment status](excel_run_log/screenshots/05_pivot_payment_status.png)
+
 ## The checks
 
 | Area | Check | Count |
