@@ -37,6 +37,18 @@ Run in PostgreSQL 18 with pgAdmin 4. Every count matches the answer key. Full st
 
 ![Query Tool: suppliers with GST credit at risk above Rs 50,000](sql_run_log/screenshots/practice_hard1_tax_at_risk_suppliers.png)
 
+## Excel in action
+
+Built in Excel with formulas, 3 PivotTables and a chart. Every count matches the answer key. Full build log: [`excel_run_log`](excel_run_log/README.md).
+
+**Summary sheet: 18 checks, 279 exceptions, all matching the answer key:**
+
+![Excel Summary sheet, 279 exceptions](excel_run_log/screenshots/01_summary_279_all_ok.png)
+
+**PivotTable and chart: suppliers with the most GST credit at risk (top 10):**
+
+![Excel PivotTable and chart: ITC at risk by supplier](excel_run_log/screenshots/06_pivot_suppliers_at_risk_chart.png)
+
 ## The checks
 
 | Area | Check | Count |
@@ -95,8 +107,10 @@ python build_excel.py --verify                        # rebuild the Excel files 
 
 ```
 data/          vendor_master, purchase_register, gstr_2b, payments, category_rates (CSV)
-excel/         InvoiceDesk_Data.xlsx (raw) and InvoiceDesk_Solved.xlsx (all checks)
+excel/         InvoiceDesk_Data.xlsx (raw), InvoiceDesk_My_Work.xlsx (built step by step), InvoiceDesk_Solved.xlsx (answer key)
 sql/           01_load … 06_exception_report, 07_report_tables (PostgreSQL)
+sql_run_log/   my SQL run with screenshots and practice queries
+excel_run_log/ my Excel build log with screenshots
 outputs/       exception_report.csv and the summary tables behind the charts
 images/        README charts (charts.py)
 answer_key/    planted errors, expected results and counts
