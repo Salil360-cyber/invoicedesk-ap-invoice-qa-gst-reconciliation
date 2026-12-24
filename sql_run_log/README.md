@@ -28,3 +28,5 @@ After the run, `\dv` shows 6 views and `\dt` shows 6 tables ([screenshot](screen
 | Hard | Month-wise invoice count with a running total (window function) | 490, 981, 1,464, 1,934, 2,405, 2,879 |
 
 Screenshots: [`screenshots/`](screenshots/) (files starting with `practice_`).
+
+My notes on the SQL part: [`my_notes.md`](my_notes.md).
